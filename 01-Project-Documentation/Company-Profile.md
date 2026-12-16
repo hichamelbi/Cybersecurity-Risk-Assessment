@@ -7,7 +7,7 @@
 | Document ID | CRA-DOC-001 |
 | Organization | Medivaris Healthcare GmbH |
 | Prepared by | Hicham El Badari |
-| Role | Junior Cybersecurity Risk Analyst (Simulated) |
+| Role | Cybersecurity Risk Analyst (Simulated) |
 | Version | 1.0 |
 | Classification | Public - Simulated |
 | Status | Draft |
